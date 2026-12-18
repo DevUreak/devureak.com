@@ -3,3 +3,6 @@
 .git/**
 .assetsignore
 wrangler.jsonc
+.wrangler
+.wrangler/**
+.gitignore
