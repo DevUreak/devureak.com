@@ -1,0 +1,11 @@
+// Cloudflare Workers (static assets only) for devureak.com — the hub page,
+// the shared privacy policy and ads.txt. .assetsignore keeps repo-only files out.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "devureak",
+  "compatibility_date": "2026-10-06",
+  "routes": [{ "pattern": "devureak.com", "custom_domain": true }],
+  "assets": {
+    "directory": "."
+  }
+}

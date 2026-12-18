@@ -1,0 +1,5 @@
+# Not part of the site. gitignore syntax, read by wrangler from the assets root.
+.git
+.git/**
+.assetsignore
+wrangler.jsonc
